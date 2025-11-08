@@ -32,7 +32,7 @@ val form = ModalForm("Test modal form")
     .noText("No")
 
 form.send(player) { targetPlayer, data ->
-    if(data == null) return
+    if(data == null) return@send
 
     targetPlayer.sendMessage(data.toString())
 }
