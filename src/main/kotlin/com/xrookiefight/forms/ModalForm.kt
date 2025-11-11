@@ -15,9 +15,9 @@ class ModalForm(title: String = "", content: String = "", yesText: String = "", 
         player.showFormWindow(form)
     }
 
-    fun send(player: Player, block: (player: Player, data: Int?) -> Unit) {
+    fun send(player: Player, block: (player: Player, data: Boolean?) -> Unit) {
         send(player, object : ModalFormResponse {
-            override fun handle(player: Player, data: Int?) {
+            override fun handle(player: Player, data: Boolean?) {
                 block(player, data)
             }
         })
