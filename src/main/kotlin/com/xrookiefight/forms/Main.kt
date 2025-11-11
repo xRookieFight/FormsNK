@@ -55,7 +55,7 @@ class Main : PluginBase(), Listener {
 
                 is FormWindowModal -> {
                     val data = (response as FormResponseModal).clickedButtonId
-                    (temp as? ModalFormResponse)?.handle(player, data)
+                    (temp as? ModalFormResponse)?.handle(player, data == 1)
                 }
             }
         }
