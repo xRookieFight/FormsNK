@@ -2,7 +2,7 @@
 
 Simple, lightweight form library for Nukkit
 
-> [!IMPORTANT]
+> [!NOTE]
 > This project is a Kotlin port and **further developed version** of [FormAPI](https://github.com/ScarletRedMan/FormAPI).  
 > We welcome contributions and issues.
 
